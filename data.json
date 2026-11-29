@@ -4,7 +4,7 @@
   "answer": "Boti Falls",
   "stat_category": "Physical Geography",
   "fun_fact": "When the two falls merge during high water levels, locals describe them as 'mating', an event often crowned by a vivid rainbow over the pool.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-11-27",
