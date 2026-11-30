@@ -4,7 +4,7 @@
   "answer": "Lake Guatavita",
   "stat_category": "Lakes",
   "fun_fact": "In 1580, a merchant partially drained the lake by carving a giant notch in its rim, recovering fine gold trinkets before the trench collapsed.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-11-28",
