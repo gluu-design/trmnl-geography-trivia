@@ -1,18 +1,11 @@
 {
-  "date": "November 29, 2026",
-  "question": "Which crater-like body of water high in the Colombian Andes served as a sacred ceremonial site for the Muisca civilization and inspired the legendary myth of El Dorado?",
-  "answer": "Lake Guatavita",
-  "stat_category": "Lakes",
-  "fun_fact": "In 1580, a merchant partially drained the lake by carving a giant notch in its rim, recovering fine gold trinkets before the trench collapsed.",
-  "show_answer": true,
+  "date": "November 30, 2026",
+  "question": "Which Slovenian karst cave system, carved by the Pivka River, opened the world's first underground post office in 1899 to handle tourist mail?",
+  "answer": "Postojna Cave",
+  "stat_category": "caves",
+  "fun_fact": "In 1872, Postojna Cave opened the world's first cave railway, which was initially pushed by cave guides before being motorized.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-11-28",
-      "question": "Located in the Eastern Region of Ghana, which twin waterfalls are famous for consisting of separate 'male' and 'female' cascades that merge into one during the peak rainy season?",
-      "answer": "Boti Falls",
-      "stat_category": "Physical Geography",
-      "fun_fact": "When the two falls merge during high water levels, locals describe them as 'mating', an event often crowned by a vivid rainbow over the pool."
-    },
     {
       "date": "2026-11-29",
       "question": "Which crater-like body of water high in the Colombian Andes served as a sacred ceremonial site for the Muisca civilization and inspired the legendary myth of El Dorado?",
@@ -26,6 +19,13 @@
       "answer": "Postojna Cave",
       "stat_category": "caves",
       "fun_fact": "In 1872, Postojna Cave opened the world's first cave railway, which was initially pushed by cave guides before being motorized."
+    },
+    {
+      "date": "2026-12-01",
+      "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
+      "answer": "Inner Niger Delta",
+      "stat_category": "Rivers & Wetlands",
+      "fun_fact": "During peak flood season, this inland delta swells to roughly the size of Switzerland before converging back into a single river channel heading toward Timbuktu."
     }
   ]
 }
