@@ -4,7 +4,7 @@
   "answer": "Postojna Cave",
   "stat_category": "caves",
   "fun_fact": "In 1872, Postojna Cave opened the world's first cave railway, which was initially pushed by cave guides before being motorized.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-11-29",
