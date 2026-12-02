@@ -1,18 +1,11 @@
 {
-  "date": "December 01, 2026",
-  "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
-  "answer": "Inner Niger Delta",
-  "stat_category": "Rivers & Wetlands",
-  "fun_fact": "During peak flood season, this inland delta swells to roughly the size of Switzerland before converging back into a single river channel heading toward Timbuktu.",
+  "date": "December 02, 2026",
+  "question": "According to Nepal's 2021 national census, which lowland ecological region is now home to more than 53% of the country's total population, reversing historical demographic dominance from the mountain and hill regions?",
+  "answer": "Terai",
+  "stat_category": "Population Distribution",
+  "fun_fact": "Successful anti-malaria campaigns using DDT in the 1950s opened the fertile Terai to massive migration from Nepal's highlands.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-11-30",
-      "question": "Which Slovenian karst cave system, carved by the Pivka River, opened the world's first underground post office in 1899 to handle tourist mail?",
-      "answer": "Postojna Cave",
-      "stat_category": "caves",
-      "fun_fact": "In 1872, Postojna Cave opened the world's first cave railway, which was initially pushed by cave guides before being motorized."
-    },
     {
       "date": "2026-12-01",
       "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
@@ -26,6 +19,13 @@
       "answer": "Terai",
       "stat_category": "Population Distribution",
       "fun_fact": "Successful anti-malaria campaigns using DDT in the 1950s opened the fertile Terai to massive migration from Nepal's highlands."
+    },
+    {
+      "date": "2026-12-03",
+      "question": "Occupying a large portion of a raised coral atoll in the Solomon Islands, which brackish body of water is the largest enclosed inland lake in the insular Pacific?",
+      "answer": "Lake Tegano",
+      "stat_category": "Lakes",
+      "fun_fact": "Lake Tegano is home to Crocker's sea snake, an endemic venomous sea snake species that evolved to live exclusively in this brackish lake."
     }
   ]
 }
