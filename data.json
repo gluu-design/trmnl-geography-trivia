@@ -1,18 +1,11 @@
 {
-  "date": "December 02, 2026",
-  "question": "According to Nepal's 2021 national census, which lowland ecological region is now home to more than 53% of the country's total population, reversing historical demographic dominance from the mountain and hill regions?",
-  "answer": "Terai",
-  "stat_category": "Population Distribution",
-  "fun_fact": "Successful anti-malaria campaigns using DDT in the 1950s opened the fertile Terai to massive migration from Nepal's highlands.",
+  "date": "December 03, 2026",
+  "question": "Occupying a large portion of a raised coral atoll in the Solomon Islands, which brackish body of water is the largest enclosed inland lake in the insular Pacific?",
+  "answer": "Lake Tegano",
+  "stat_category": "Lakes",
+  "fun_fact": "Lake Tegano is home to Crocker's sea snake, an endemic venomous sea snake species that evolved to live exclusively in this brackish lake.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-01",
-      "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
-      "answer": "Inner Niger Delta",
-      "stat_category": "Rivers & Wetlands",
-      "fun_fact": "During peak flood season, this inland delta swells to roughly the size of Switzerland before converging back into a single river channel heading toward Timbuktu."
-    },
     {
       "date": "2026-12-02",
       "question": "According to Nepal's 2021 national census, which lowland ecological region is now home to more than 53% of the country's total population, reversing historical demographic dominance from the mountain and hill regions?",
@@ -26,6 +19,13 @@
       "answer": "Lake Tegano",
       "stat_category": "Lakes",
       "fun_fact": "Lake Tegano is home to Crocker's sea snake, an endemic venomous sea snake species that evolved to live exclusively in this brackish lake."
+    },
+    {
+      "date": "2026-12-04",
+      "question": "Which Tanzanian national park, nicknamed the 'Serengeti of Flowers' or 'God's Garden', was the first in tropical Africa established specifically to protect its rich flora?",
+      "answer": "Kitulo National Park",
+      "stat_category": "National Parks",
+      "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania."
     }
   ]
 }
