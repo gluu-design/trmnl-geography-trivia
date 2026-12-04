@@ -61,7 +61,8 @@
     "Colombia",
     "Slovenia",
     "Mali",
-    "Solomon Islands"
+    "Solomon Islands",
+    "Niger"
   ],
   "past_trivia": [
     {
@@ -848,26 +849,26 @@
       "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania.",
       "country": "Tanzania",
       "date": "December 04, 2026"
+    },
+    {
+      "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
+      "answer": "Aïr Mountains",
+      "stat_category": "Plateaus & Valleys",
+      "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
+      "country": "Niger",
+      "date": "December 05, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Occupying a large portion of a raised coral atoll in the Solomon Islands, which brackish body of water is the largest enclosed inland lake in the insular Pacific?",
-    "answer": "Lake Tegano",
-    "stat_category": "Lakes",
-    "fun_fact": "Lake Tegano is home to Crocker's sea snake, an endemic venomous sea snake species that evolved to live exclusively in this brackish lake.",
-    "country": "Solomon Islands",
-    "date": "December 03, 2026"
+    "question": "Which Tanzanian national park, nicknamed the 'Serengeti of Flowers' or 'God's Garden', was the first in tropical Africa established specifically to protect its rich flora?",
+    "answer": "Kitulo National Park",
+    "stat_category": "National Parks",
+    "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania.",
+    "country": "Tanzania",
+    "date": "December 04, 2026"
   },
-  "last_run_date": "December 03, 2026",
+  "last_run_date": "December 04, 2026",
   "schedule": {
-    "2026-11-26": {
-      "question": "Which active stratovolcano, the highest peak in Cape Verde, features a community inside its vast caldera that famously cultivates grapes in volcanic ash to produce prized wine?",
-      "answer": "Pico do Fogo",
-      "stat_category": "Mountains",
-      "fun_fact": "Despite devastating eruptions in 1995 and 2014, local vintners consistently return to the caldera floor to cultivate vines in the mineral-rich volcanic ash.",
-      "country": "Cape Verde",
-      "date": "November 26, 2026"
-    },
     "2026-11-27": {
       "question": "Rising on Senegal's Cap-Vert peninsula near Dakar, what pair of extinct volcanic cones marks the westernmost volcanic formation on the African mainland?",
       "answer": "Les Mamelles",
@@ -931,6 +932,14 @@
       "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania.",
       "country": "Tanzania",
       "date": "December 04, 2026"
+    },
+    "2026-12-05": {
+      "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
+      "answer": "Aïr Mountains",
+      "stat_category": "Plateaus & Valleys",
+      "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
+      "country": "Niger",
+      "date": "December 05, 2026"
     }
   }
 }
