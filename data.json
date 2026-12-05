@@ -4,7 +4,7 @@
   "answer": "Kitulo National Park",
   "stat_category": "National Parks",
   "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-03",
