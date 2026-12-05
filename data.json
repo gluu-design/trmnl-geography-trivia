@@ -1,18 +1,11 @@
 {
-  "date": "December 04, 2026",
-  "question": "Which Tanzanian national park, nicknamed the 'Serengeti of Flowers' or 'God's Garden', was the first in tropical Africa established specifically to protect its rich flora?",
-  "answer": "Kitulo National Park",
-  "stat_category": "National Parks",
-  "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania.",
-  "show_answer": true,
+  "date": "December 05, 2026",
+  "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
+  "answer": "Aïr Mountains",
+  "stat_category": "Plateaus & Valleys",
+  "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-03",
-      "question": "Occupying a large portion of a raised coral atoll in the Solomon Islands, which brackish body of water is the largest enclosed inland lake in the insular Pacific?",
-      "answer": "Lake Tegano",
-      "stat_category": "Lakes",
-      "fun_fact": "Lake Tegano is home to Crocker's sea snake, an endemic venomous sea snake species that evolved to live exclusively in this brackish lake."
-    },
     {
       "date": "2026-12-04",
       "question": "Which Tanzanian national park, nicknamed the 'Serengeti of Flowers' or 'God's Garden', was the first in tropical Africa established specifically to protect its rich flora?",
@@ -26,6 +19,13 @@
       "answer": "Aïr Mountains",
       "stat_category": "Plateaus & Valleys",
       "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period."
+    },
+    {
+      "date": "2026-12-06",
+      "question": "Located in the Maldives' Baa Atoll, which funnel-shaped marine protected area is celebrated for hosting massive seasonal gatherings of reef manta rays exhibiting 'cyclone feeding'?",
+      "answer": "Hanifaru Bay",
+      "stat_category": "Marine Geography",
+      "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed."
     }
   ]
 }
