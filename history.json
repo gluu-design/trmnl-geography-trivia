@@ -63,7 +63,8 @@
     "Mali",
     "Solomon Islands",
     "Niger",
-    "Maldives"
+    "Maldives",
+    "Bangladesh"
   ],
   "past_trivia": [
     {
@@ -866,26 +867,26 @@
       "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
       "country": "Maldives",
       "date": "December 06, 2026"
+    },
+    {
+      "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
+      "answer": "St. Martin's Island",
+      "stat_category": "Islands",
+      "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
+      "country": "Bangladesh",
+      "date": "December 07, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
-    "answer": "Aïr Mountains",
-    "stat_category": "Plateaus & Valleys",
-    "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
-    "country": "Niger",
-    "date": "December 05, 2026"
+    "question": "Located in the Maldives' Baa Atoll, which funnel-shaped marine protected area is celebrated for hosting massive seasonal gatherings of reef manta rays exhibiting 'cyclone feeding'?",
+    "answer": "Hanifaru Bay",
+    "stat_category": "Marine Geography",
+    "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
+    "country": "Maldives",
+    "date": "December 06, 2026"
   },
-  "last_run_date": "December 05, 2026",
+  "last_run_date": "December 06, 2026",
   "schedule": {
-    "2026-11-28": {
-      "question": "Located in the Eastern Region of Ghana, which twin waterfalls are famous for consisting of separate 'male' and 'female' cascades that merge into one during the peak rainy season?",
-      "answer": "Boti Falls",
-      "stat_category": "Physical Geography",
-      "fun_fact": "When the two falls merge during high water levels, locals describe them as 'mating', an event often crowned by a vivid rainbow over the pool.",
-      "country": "Ghana",
-      "date": "November 28, 2026"
-    },
     "2026-11-29": {
       "question": "Which crater-like body of water high in the Colombian Andes served as a sacred ceremonial site for the Muisca civilization and inspired the legendary myth of El Dorado?",
       "answer": "Lake Guatavita",
@@ -949,6 +950,14 @@
       "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
       "country": "Maldives",
       "date": "December 06, 2026"
+    },
+    "2026-12-07": {
+      "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
+      "answer": "St. Martin's Island",
+      "stat_category": "Islands",
+      "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
+      "country": "Bangladesh",
+      "date": "December 07, 2026"
     }
   }
 }

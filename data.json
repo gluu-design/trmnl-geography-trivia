@@ -1,18 +1,11 @@
 {
-  "date": "December 05, 2026",
-  "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
-  "answer": "Aïr Mountains",
-  "stat_category": "Plateaus & Valleys",
-  "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
-  "show_answer": true,
+  "date": "December 06, 2026",
+  "question": "Located in the Maldives' Baa Atoll, which funnel-shaped marine protected area is celebrated for hosting massive seasonal gatherings of reef manta rays exhibiting 'cyclone feeding'?",
+  "answer": "Hanifaru Bay",
+  "stat_category": "Marine Geography",
+  "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-04",
-      "question": "Which Tanzanian national park, nicknamed the 'Serengeti of Flowers' or 'God's Garden', was the first in tropical Africa established specifically to protect its rich flora?",
-      "answer": "Kitulo National Park",
-      "stat_category": "National Parks",
-      "fun_fact": "Kitulo National Park protects over 40 species of wild terrestrial orchids, many of which are endemic to southern Tanzania."
-    },
     {
       "date": "2026-12-05",
       "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
@@ -26,6 +19,13 @@
       "answer": "Hanifaru Bay",
       "stat_category": "Marine Geography",
       "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed."
+    },
+    {
+      "date": "2026-12-07",
+      "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
+      "answer": "St. Martin's Island",
+      "stat_category": "Islands",
+      "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh."
     }
   ]
 }
