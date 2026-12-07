@@ -4,7 +4,7 @@
   "answer": "Hanifaru Bay",
   "stat_category": "Marine Geography",
   "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-05",
