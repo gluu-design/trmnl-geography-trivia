@@ -64,7 +64,8 @@
     "Solomon Islands",
     "Niger",
     "Maldives",
-    "Bangladesh"
+    "Bangladesh",
+    "Tunisia"
   ],
   "past_trivia": [
     {
@@ -875,26 +876,26 @@
       "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
       "country": "Bangladesh",
       "date": "December 07, 2026"
+    },
+    {
+      "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
+      "answer": "Kerkennah Islands",
+      "stat_category": "Maritime Geography",
+      "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
+      "country": "Tunisia",
+      "date": "December 08, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Located in the Maldives' Baa Atoll, which funnel-shaped marine protected area is celebrated for hosting massive seasonal gatherings of reef manta rays exhibiting 'cyclone feeding'?",
-    "answer": "Hanifaru Bay",
-    "stat_category": "Marine Geography",
-    "fun_fact": "During southwest monsoons, trapped plankton leads up to 200 manta rays to form a synchronized, swirling underwater vortex to filter-feed.",
-    "country": "Maldives",
-    "date": "December 06, 2026"
+    "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
+    "answer": "St. Martin's Island",
+    "stat_category": "Islands",
+    "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
+    "country": "Bangladesh",
+    "date": "December 07, 2026"
   },
-  "last_run_date": "December 06, 2026",
+  "last_run_date": "December 07, 2026",
   "schedule": {
-    "2026-11-29": {
-      "question": "Which crater-like body of water high in the Colombian Andes served as a sacred ceremonial site for the Muisca civilization and inspired the legendary myth of El Dorado?",
-      "answer": "Lake Guatavita",
-      "stat_category": "Lakes",
-      "fun_fact": "In 1580, a merchant partially drained the lake by carving a giant notch in its rim, recovering fine gold trinkets before the trench collapsed.",
-      "country": "Colombia",
-      "date": "November 29, 2026"
-    },
     "2026-11-30": {
       "question": "Which Slovenian karst cave system, carved by the Pivka River, opened the world's first underground post office in 1899 to handle tourist mail?",
       "answer": "Postojna Cave",
@@ -958,6 +959,14 @@
       "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
       "country": "Bangladesh",
       "date": "December 07, 2026"
+    },
+    "2026-12-08": {
+      "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
+      "answer": "Kerkennah Islands",
+      "stat_category": "Maritime Geography",
+      "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
+      "country": "Tunisia",
+      "date": "December 08, 2026"
     }
   }
 }
