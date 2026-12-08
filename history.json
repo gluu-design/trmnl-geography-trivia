@@ -884,26 +884,26 @@
       "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
       "country": "Tunisia",
       "date": "December 08, 2026"
+    },
+    {
+      "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
+      "answer": "Mawson Peak",
+      "stat_category": "Extreme Points",
+      "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
+      "country": "Australia",
+      "date": "December 09, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
-    "answer": "St. Martin's Island",
-    "stat_category": "Islands",
-    "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
-    "country": "Bangladesh",
-    "date": "December 07, 2026"
+    "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
+    "answer": "Kerkennah Islands",
+    "stat_category": "Maritime Geography",
+    "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
+    "country": "Tunisia",
+    "date": "December 08, 2026"
   },
-  "last_run_date": "December 07, 2026",
+  "last_run_date": "December 08, 2026",
   "schedule": {
-    "2026-11-30": {
-      "question": "Which Slovenian karst cave system, carved by the Pivka River, opened the world's first underground post office in 1899 to handle tourist mail?",
-      "answer": "Postojna Cave",
-      "stat_category": "caves",
-      "fun_fact": "In 1872, Postojna Cave opened the world's first cave railway, which was initially pushed by cave guides before being motorized.",
-      "country": "Slovenia",
-      "date": "November 30, 2026"
-    },
     "2026-12-01": {
       "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
       "answer": "Inner Niger Delta",
@@ -967,6 +967,14 @@
       "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
       "country": "Tunisia",
       "date": "December 08, 2026"
+    },
+    "2026-12-09": {
+      "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
+      "answer": "Mawson Peak",
+      "stat_category": "Extreme Points",
+      "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
+      "country": "Australia",
+      "date": "December 09, 2026"
     }
   }
 }
