@@ -1,18 +1,11 @@
 {
-  "date": "December 08, 2026",
-  "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
-  "answer": "Kerkennah Islands",
-  "stat_category": "Maritime Geography",
-  "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
+  "date": "December 09, 2026",
+  "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
+  "answer": "Mawson Peak",
+  "stat_category": "Extreme Points",
+  "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-07",
-      "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
-      "answer": "St. Martin's Island",
-      "stat_category": "Islands",
-      "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh."
-    },
     {
       "date": "2026-12-08",
       "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
@@ -26,6 +19,13 @@
       "answer": "Mawson Peak",
       "stat_category": "Extreme Points",
       "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016."
+    },
+    {
+      "date": "2026-12-10",
+      "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
+      "answer": "Valle Nuevo National Park",
+      "stat_category": "Climate records",
+      "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'"
     }
   ]
 }

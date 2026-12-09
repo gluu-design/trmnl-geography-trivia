@@ -65,7 +65,8 @@
     "Niger",
     "Maldives",
     "Bangladesh",
-    "Tunisia"
+    "Tunisia",
+    "Dominican Republic"
   ],
   "past_trivia": [
     {
@@ -892,26 +893,26 @@
       "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
       "country": "Australia",
       "date": "December 09, 2026"
+    },
+    {
+      "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
+      "answer": "Valle Nuevo National Park",
+      "stat_category": "Climate records",
+      "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
+      "country": "Dominican Republic",
+      "date": "December 10, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
-    "answer": "Kerkennah Islands",
-    "stat_category": "Maritime Geography",
-    "fun_fact": "Fishermen here use woven date-palm fronds called 'charfia' to build labyrinthine traps across their privately deeded underwater plots.",
-    "country": "Tunisia",
-    "date": "December 08, 2026"
+    "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
+    "answer": "Mawson Peak",
+    "stat_category": "Extreme Points",
+    "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
+    "country": "Australia",
+    "date": "December 09, 2026"
   },
-  "last_run_date": "December 08, 2026",
+  "last_run_date": "December 09, 2026",
   "schedule": {
-    "2026-12-01": {
-      "question": "Spanning up to 40,000 square kilometers in central Mali, what massive seasonal wetland forms where the Niger and Bani rivers spread across a vast, flat floodplain in the southern Sahel?",
-      "answer": "Inner Niger Delta",
-      "stat_category": "Rivers & Wetlands",
-      "fun_fact": "During peak flood season, this inland delta swells to roughly the size of Switzerland before converging back into a single river channel heading toward Timbuktu.",
-      "country": "Mali",
-      "date": "December 01, 2026"
-    },
     "2026-12-02": {
       "question": "According to Nepal's 2021 national census, which lowland ecological region is now home to more than 53% of the country's total population, reversing historical demographic dominance from the mountain and hill regions?",
       "answer": "Terai",
@@ -975,6 +976,14 @@
       "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
       "country": "Australia",
       "date": "December 09, 2026"
+    },
+    "2026-12-10": {
+      "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
+      "answer": "Valle Nuevo National Park",
+      "stat_category": "Climate records",
+      "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
+      "country": "Dominican Republic",
+      "date": "December 10, 2026"
     }
   }
 }
