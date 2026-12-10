@@ -66,7 +66,8 @@
     "Maldives",
     "Bangladesh",
     "Tunisia",
-    "Dominican Republic"
+    "Dominican Republic",
+    "Bhutan"
   ],
   "past_trivia": [
     {
@@ -901,26 +902,26 @@
       "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
       "country": "Dominican Republic",
       "date": "December 10, 2026"
+    },
+    {
+      "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
+      "answer": "Membartsho",
+      "stat_category": "Lakes",
+      "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend.",
+      "country": "Bhutan",
+      "date": "December 11, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
-    "answer": "Mawson Peak",
-    "stat_category": "Extreme Points",
-    "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
-    "country": "Australia",
-    "date": "December 09, 2026"
+    "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
+    "answer": "Valle Nuevo National Park",
+    "stat_category": "Climate records",
+    "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
+    "country": "Dominican Republic",
+    "date": "December 10, 2026"
   },
-  "last_run_date": "December 09, 2026",
+  "last_run_date": "December 10, 2026",
   "schedule": {
-    "2026-12-02": {
-      "question": "According to Nepal's 2021 national census, which lowland ecological region is now home to more than 53% of the country's total population, reversing historical demographic dominance from the mountain and hill regions?",
-      "answer": "Terai",
-      "stat_category": "Population Distribution",
-      "fun_fact": "Successful anti-malaria campaigns using DDT in the 1950s opened the fertile Terai to massive migration from Nepal's highlands.",
-      "country": "Nepal",
-      "date": "December 02, 2026"
-    },
     "2026-12-03": {
       "question": "Occupying a large portion of a raised coral atoll in the Solomon Islands, which brackish body of water is the largest enclosed inland lake in the insular Pacific?",
       "answer": "Lake Tegano",
@@ -984,6 +985,14 @@
       "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
       "country": "Dominican Republic",
       "date": "December 10, 2026"
+    },
+    "2026-12-11": {
+      "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
+      "answer": "Membartsho",
+      "stat_category": "Lakes",
+      "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend.",
+      "country": "Bhutan",
+      "date": "December 11, 2026"
     }
   }
 }
