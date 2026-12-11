@@ -4,7 +4,7 @@
   "answer": "Valle Nuevo National Park",
   "stat_category": "Climate records",
   "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-09",
