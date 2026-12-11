@@ -1,18 +1,11 @@
 {
-  "date": "December 10, 2026",
-  "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
-  "answer": "Valle Nuevo National Park",
-  "stat_category": "Climate records",
-  "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
-  "show_answer": true,
+  "date": "December 11, 2026",
+  "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
+  "answer": "Membartsho",
+  "stat_category": "Lakes",
+  "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-09",
-      "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
-      "answer": "Mawson Peak",
-      "stat_category": "Extreme Points",
-      "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016."
-    },
     {
       "date": "2026-12-10",
       "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
@@ -26,6 +19,13 @@
       "answer": "Membartsho",
       "stat_category": "Lakes",
       "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend."
+    },
+    {
+      "date": "2026-12-12",
+      "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
+      "answer": "Naihehe Cave",
+      "stat_category": "Caves",
+      "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors."
     }
   ]
 }
