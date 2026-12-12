@@ -1,18 +1,11 @@
 {
-  "date": "December 11, 2026",
-  "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
-  "answer": "Membartsho",
-  "stat_category": "Lakes",
-  "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend.",
+  "date": "December 12, 2026",
+  "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
+  "answer": "Naihehe Cave",
+  "stat_category": "Caves",
+  "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-10",
-      "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
-      "answer": "Valle Nuevo National Park",
-      "stat_category": "Climate records",
-      "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'"
-    },
     {
       "date": "2026-12-11",
       "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
@@ -26,6 +19,13 @@
       "answer": "Naihehe Cave",
       "stat_category": "Caves",
       "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors."
+    },
+    {
+      "date": "2026-12-13",
+      "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
+      "answer": "Joya de Cerén",
+      "stat_category": "Archaeological Landmarks",
+      "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted."
     }
   ]
 }
