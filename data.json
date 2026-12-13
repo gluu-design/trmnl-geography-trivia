@@ -4,7 +4,7 @@
   "answer": "Naihehe Cave",
   "stat_category": "Caves",
   "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-11",
