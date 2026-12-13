@@ -69,7 +69,8 @@
     "Dominican Republic",
     "Bhutan",
     "Fiji",
-    "El Salvador"
+    "El Salvador",
+    "South Africa"
   ],
   "past_trivia": [
     {
@@ -928,26 +929,26 @@
       "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted.",
       "country": "El Salvador",
       "date": "December 13, 2026"
+    },
+    {
+      "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
+      "answer": "Nooitgedacht Glacial Pavements",
+      "stat_category": "glaciology",
+      "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
+      "country": "South Africa",
+      "date": "December 14, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
-    "answer": "Naihehe Cave",
-    "stat_category": "Caves",
-    "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors.",
-    "country": "Fiji",
-    "date": "December 12, 2026"
+    "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
+    "answer": "Joya de Cerén",
+    "stat_category": "Archaeological Landmarks",
+    "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted.",
+    "country": "El Salvador",
+    "date": "December 13, 2026"
   },
-  "last_run_date": "December 12, 2026",
+  "last_run_date": "December 13, 2026",
   "schedule": {
-    "2026-12-05": {
-      "question": "Dissected by steep seasonal river valleys known as koris, which vast elevated plateau and massif in northern Niger rises dramatically out of the sands of the Ténéré desert?",
-      "answer": "Aïr Mountains",
-      "stat_category": "Plateaus & Valleys",
-      "fun_fact": "The Aïr Mountains host the life-size Dabous Giraffes petroglyphs, carved over 7,000 years ago during the Green Sahara period.",
-      "country": "Niger",
-      "date": "December 05, 2026"
-    },
     "2026-12-06": {
       "question": "Located in the Maldives' Baa Atoll, which funnel-shaped marine protected area is celebrated for hosting massive seasonal gatherings of reef manta rays exhibiting 'cyclone feeding'?",
       "answer": "Hanifaru Bay",
@@ -1011,6 +1012,14 @@
       "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted.",
       "country": "El Salvador",
       "date": "December 13, 2026"
+    },
+    "2026-12-14": {
+      "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
+      "answer": "Nooitgedacht Glacial Pavements",
+      "stat_category": "glaciology",
+      "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
+      "country": "South Africa",
+      "date": "December 14, 2026"
     }
   }
 }

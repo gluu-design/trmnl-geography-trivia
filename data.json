@@ -1,18 +1,11 @@
 {
-  "date": "December 12, 2026",
-  "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
-  "answer": "Naihehe Cave",
-  "stat_category": "Caves",
-  "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors.",
-  "show_answer": true,
+  "date": "December 13, 2026",
+  "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
+  "answer": "Joya de Cerén",
+  "stat_category": "Archaeological Landmarks",
+  "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-11",
-      "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
-      "answer": "Membartsho",
-      "stat_category": "Lakes",
-      "fun_fact": "Pilgrims float small butter lamps on Membartsho's sacred waters during festivals, creating a glowing tribute to the ancient legend."
-    },
     {
       "date": "2026-12-12",
       "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
@@ -26,6 +19,13 @@
       "answer": "Joya de Cerén",
       "stat_category": "Archaeological Landmarks",
       "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted."
+    },
+    {
+      "date": "2026-12-14",
+      "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
+      "answer": "Nooitgedacht Glacial Pavements",
+      "stat_category": "glaciology",
+      "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings."
     }
   ]
 }
