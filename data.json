@@ -1,18 +1,11 @@
 {
-  "date": "December 13, 2026",
-  "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
-  "answer": "Joya de Cerén",
-  "stat_category": "Archaeological Landmarks",
-  "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted.",
+  "date": "December 14, 2026",
+  "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
+  "answer": "Nooitgedacht Glacial Pavements",
+  "stat_category": "glaciology",
+  "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-12",
-      "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
-      "answer": "Naihehe Cave",
-      "stat_category": "Caves",
-      "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors."
-    },
     {
       "date": "2026-12-13",
       "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
@@ -26,6 +19,13 @@
       "answer": "Nooitgedacht Glacial Pavements",
       "stat_category": "glaciology",
       "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings."
+    },
+    {
+      "date": "2026-12-15",
+      "question": "Which archipelago of nine uninhabited limestone islets off the coast of Barka is protected as an Omani nature reserve renowned for pristine coral reefs and dense nesting sites of hawksbill turtles?",
+      "answer": "Daymaniyat Islands",
+      "stat_category": "Marine Biology & Ecology",
+      "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman."
     }
   ]
 }
