@@ -946,26 +946,26 @@
       "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman.",
       "country": "Oman",
       "date": "December 15, 2026"
+    },
+    {
+      "question": "Which planned Central American capital city was founded in 1970 to replace a hurricane-ravaged coastal city, making it one of the newest and smallest national capitals in the world?",
+      "answer": "Belmopan",
+      "stat_category": "Capital Cities",
+      "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region.",
+      "country": "Belize",
+      "date": "December 16, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
-    "answer": "Nooitgedacht Glacial Pavements",
-    "stat_category": "glaciology",
-    "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
-    "country": "South Africa",
-    "date": "December 14, 2026"
+    "question": "Which archipelago of nine uninhabited limestone islets off the coast of Barka is protected as an Omani nature reserve renowned for pristine coral reefs and dense nesting sites of hawksbill turtles?",
+    "answer": "Daymaniyat Islands",
+    "stat_category": "Marine Biology & Ecology",
+    "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman.",
+    "country": "Oman",
+    "date": "December 15, 2026"
   },
-  "last_run_date": "December 14, 2026",
+  "last_run_date": "December 15, 2026",
   "schedule": {
-    "2026-12-07": {
-      "question": "Locally known as 'Narikel Jinjira' or 'Coconut Island', what small landmass in the northeastern Bay of Bengal is the only coral reef island in Bangladesh?",
-      "answer": "St. Martin's Island",
-      "stat_category": "Islands",
-      "fun_fact": "During low tide, the connected coral islet of Chera Dwip emerges, forming the southernmost point of Bangladesh.",
-      "country": "Bangladesh",
-      "date": "December 07, 2026"
-    },
     "2026-12-08": {
       "question": "Which archipelago off the eastern coast of Tunisia is renowned for its centuries-old maritime tenure system, where parcels of the surrounding shallow sea are legally surveyed, titled, and inherited like plots of terrestrial land?",
       "answer": "Kerkennah Islands",
@@ -1029,6 +1029,14 @@
       "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman.",
       "country": "Oman",
       "date": "December 15, 2026"
+    },
+    "2026-12-16": {
+      "question": "Which planned Central American capital city was founded in 1970 to replace a hurricane-ravaged coastal city, making it one of the newest and smallest national capitals in the world?",
+      "answer": "Belmopan",
+      "stat_category": "Capital Cities",
+      "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region.",
+      "country": "Belize",
+      "date": "December 16, 2026"
     }
   }
 }

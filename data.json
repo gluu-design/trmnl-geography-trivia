@@ -1,18 +1,11 @@
 {
-  "date": "December 14, 2026",
-  "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
-  "answer": "Nooitgedacht Glacial Pavements",
-  "stat_category": "glaciology",
-  "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
+  "date": "December 15, 2026",
+  "question": "Which archipelago of nine uninhabited limestone islets off the coast of Barka is protected as an Omani nature reserve renowned for pristine coral reefs and dense nesting sites of hawksbill turtles?",
+  "answer": "Daymaniyat Islands",
+  "stat_category": "Marine Biology & Ecology",
+  "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman.",
   "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-13",
-      "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
-      "answer": "Joya de Cerén",
-      "stat_category": "Archaeological Landmarks",
-      "fun_fact": "Unlike Pompeii, no human remains have been found at Joya de Cerén, suggesting villagers escaped before the Loma Caldera volcano erupted."
-    },
     {
       "date": "2026-12-14",
       "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
@@ -26,6 +19,13 @@
       "answer": "Daymaniyat Islands",
       "stat_category": "Marine Biology & Ecology",
       "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman."
+    },
+    {
+      "date": "2026-12-16",
+      "question": "Which planned Central American capital city was founded in 1970 to replace a hurricane-ravaged coastal city, making it one of the newest and smallest national capitals in the world?",
+      "answer": "Belmopan",
+      "stat_category": "Capital Cities",
+      "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region."
     }
   ]
 }
