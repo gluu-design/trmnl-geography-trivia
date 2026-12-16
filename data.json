@@ -4,7 +4,7 @@
   "answer": "Daymaniyat Islands",
   "stat_category": "Marine Biology & Ecology",
   "fun_fact": "The Daymaniyat Islands host over 100 species of reef-building corals and serve as a vital migratory stop for whale sharks in the Gulf of Oman.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-14",
