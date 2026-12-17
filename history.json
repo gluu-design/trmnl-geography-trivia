@@ -72,7 +72,8 @@
     "El Salvador",
     "South Africa",
     "Oman",
-    "Switzerland"
+    "Switzerland",
+    "Uganda"
   ],
   "past_trivia": [
     {
@@ -963,26 +964,26 @@
       "fun_fact": "Every year, the Niesen Stair Run challenges athletes to climb all 11,674 steps, ascending over 1,660 meters of elevation in just 3.4 km.",
       "country": "Switzerland",
       "date": "December 17, 2026"
+    },
+    {
+      "question": "Which terraced lake in southwestern Uganda, whose name translates to 'place of little birds', is known for containing 29 islands, including the tiny Akampene or 'Punishment Island'?",
+      "answer": "Lake Bunyonyi",
+      "stat_category": "Lakes",
+      "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
+      "country": "Uganda",
+      "date": "December 18, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which planned Central American capital city was founded in 1970 to replace a hurricane-ravaged coastal city, making it one of the newest and smallest national capitals in the world?",
-    "answer": "Belmopan",
-    "stat_category": "Capital Cities",
-    "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region.",
-    "country": "Belize",
-    "date": "December 16, 2026"
+    "question": "Rising above Lake Thun in the Bernese Alps, which pyramid-shaped Swiss mountain is flanked by the world's longest staircase, comprising 11,674 steps along its funicular railway?",
+    "answer": "Mount Niesen",
+    "stat_category": "Mountains",
+    "fun_fact": "Every year, the Niesen Stair Run challenges athletes to climb all 11,674 steps, ascending over 1,660 meters of elevation in just 3.4 km.",
+    "country": "Switzerland",
+    "date": "December 17, 2026"
   },
-  "last_run_date": "December 16, 2026",
+  "last_run_date": "December 17, 2026",
   "schedule": {
-    "2026-12-09": {
-      "question": "Which active volcano on subantarctic Heard Island stands at 2,745 meters, making it the highest peak in Australian sovereign territory outside of Antarctica?",
-      "answer": "Mawson Peak",
-      "stat_category": "Extreme Points",
-      "fun_fact": "Standing 517 meters taller than mainland Australia's Mount Kosciuszko, Mawson Peak is an active stratovolcano that erupted as recently as 2016.",
-      "country": "Australia",
-      "date": "December 09, 2026"
-    },
     "2026-12-10": {
       "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
       "answer": "Valle Nuevo National Park",
@@ -1046,6 +1047,14 @@
       "fun_fact": "Every year, the Niesen Stair Run challenges athletes to climb all 11,674 steps, ascending over 1,660 meters of elevation in just 3.4 km.",
       "country": "Switzerland",
       "date": "December 17, 2026"
+    },
+    "2026-12-18": {
+      "question": "Which terraced lake in southwestern Uganda, whose name translates to 'place of little birds', is known for containing 29 islands, including the tiny Akampene or 'Punishment Island'?",
+      "answer": "Lake Bunyonyi",
+      "stat_category": "Lakes",
+      "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
+      "country": "Uganda",
+      "date": "December 18, 2026"
     }
   }
 }
