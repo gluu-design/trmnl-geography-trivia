@@ -4,7 +4,7 @@
   "answer": "Belmopan",
   "stat_category": "Capital Cities",
   "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-15",
