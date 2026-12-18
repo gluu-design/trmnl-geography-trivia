@@ -4,7 +4,7 @@
   "answer": "Mount Niesen",
   "stat_category": "Mountains",
   "fun_fact": "Every year, the Niesen Stair Run challenges athletes to climb all 11,674 steps, ascending over 1,660 meters of elevation in just 3.4 km.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-16",
