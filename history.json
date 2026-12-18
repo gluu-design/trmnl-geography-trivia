@@ -73,7 +73,8 @@
     "South Africa",
     "Oman",
     "Switzerland",
-    "Uganda"
+    "Uganda",
+    "France"
   ],
   "past_trivia": [
     {
@@ -972,26 +973,26 @@
       "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
       "country": "Uganda",
       "date": "December 18, 2026"
+    },
+    {
+      "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
+      "answer": "Bossons Glacier",
+      "stat_category": "Glaciology",
+      "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
+      "country": "France",
+      "date": "December 19, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Rising above Lake Thun in the Bernese Alps, which pyramid-shaped Swiss mountain is flanked by the world's longest staircase, comprising 11,674 steps along its funicular railway?",
-    "answer": "Mount Niesen",
-    "stat_category": "Mountains",
-    "fun_fact": "Every year, the Niesen Stair Run challenges athletes to climb all 11,674 steps, ascending over 1,660 meters of elevation in just 3.4 km.",
-    "country": "Switzerland",
-    "date": "December 17, 2026"
+    "question": "Which terraced lake in southwestern Uganda, whose name translates to 'place of little birds', is known for containing 29 islands, including the tiny Akampene or 'Punishment Island'?",
+    "answer": "Lake Bunyonyi",
+    "stat_category": "Lakes",
+    "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
+    "country": "Uganda",
+    "date": "December 18, 2026"
   },
-  "last_run_date": "December 17, 2026",
+  "last_run_date": "December 18, 2026",
   "schedule": {
-    "2026-12-10": {
-      "question": "Located at an elevation exceeding 2,200 meters in the Cordillera Central, which plateau and national park holds the record for the lowest temperature ever officially recorded in the Caribbean at −7 °C (19.4 °F)?",
-      "answer": "Valle Nuevo National Park",
-      "stat_category": "Climate records",
-      "fun_fact": "Because freezing temperatures and frost occur regularly in Valle Nuevo, the nearby valley is nicknamed 'The Switzerland of the Caribbean.'",
-      "country": "Dominican Republic",
-      "date": "December 10, 2026"
-    },
     "2026-12-11": {
       "question": "Located in the Tang Valley of Bhutan's Bumthang District, which sacred body of water translates to 'Burning Lake' after a 15th-century saint allegedly emerged from its depths with a lamp still aflame?",
       "answer": "Membartsho",
@@ -1055,6 +1056,14 @@
       "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
       "country": "Uganda",
       "date": "December 18, 2026"
+    },
+    "2026-12-19": {
+      "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
+      "answer": "Bossons Glacier",
+      "stat_category": "Glaciology",
+      "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
+      "country": "France",
+      "date": "December 19, 2026"
     }
   }
 }
