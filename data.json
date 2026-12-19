@@ -4,7 +4,7 @@
   "answer": "Lake Bunyonyi",
   "stat_category": "Lakes",
   "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-17",
