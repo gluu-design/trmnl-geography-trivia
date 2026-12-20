@@ -74,7 +74,8 @@
     "Oman",
     "Switzerland",
     "Uganda",
-    "France"
+    "France",
+    "Taiwan"
   ],
   "past_trivia": [
     {
@@ -989,26 +990,26 @@
       "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes.",
       "country": "Jordan",
       "date": "December 20, 2026"
+    },
+    {
+      "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
+      "answer": "Dongsha Atoll",
+      "stat_category": "Reefs and marine life",
+      "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles.",
+      "country": "Taiwan",
+      "date": "December 21, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
-    "answer": "Bossons Glacier",
-    "stat_category": "Glaciology",
-    "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
-    "country": "France",
-    "date": "December 19, 2026"
+    "question": "Which 8th-century desert castle in eastern Jordan is renowned for its UNESCO-listed frescoes, including the earliest known depiction of the zodiac painted on a hemispherical dome?",
+    "answer": "Qasr Amra",
+    "stat_category": "Historical Architecture",
+    "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes.",
+    "country": "Jordan",
+    "date": "December 20, 2026"
   },
-  "last_run_date": "December 19, 2026",
+  "last_run_date": "December 20, 2026",
   "schedule": {
-    "2026-12-12": {
-      "question": "Located in the Sigatoka Valley, which vast limestone cavern system served as a hidden fortress for the Sautabu clan during 19th-century tribal wars and still contains an intact subterranean cannibal oven?",
-      "answer": "Naihehe Cave",
-      "stat_category": "Caves",
-      "fun_fact": "The name Naihehe translates to 'a place to get lost,' referencing the dark, labyrinthine chambers that protected the clan from rival warriors.",
-      "country": "Fiji",
-      "date": "December 12, 2026"
-    },
     "2026-12-13": {
       "question": "Known as the 'Pompeii of the Americas', which UNESCO-listed archaeological landmark preserves a 7th-century peasant farming village buried under volcanic ash?",
       "answer": "Joya de Cerén",
@@ -1072,6 +1073,14 @@
       "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes.",
       "country": "Jordan",
       "date": "December 20, 2026"
+    },
+    "2026-12-21": {
+      "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
+      "answer": "Dongsha Atoll",
+      "stat_category": "Reefs and marine life",
+      "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles.",
+      "country": "Taiwan",
+      "date": "December 21, 2026"
     }
   }
 }

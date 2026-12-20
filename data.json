@@ -1,18 +1,11 @@
 {
-  "date": "December 19, 2026",
-  "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
-  "answer": "Bossons Glacier",
-  "stat_category": "Glaciology",
-  "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
-  "show_answer": true,
+  "date": "December 20, 2026",
+  "question": "Which 8th-century desert castle in eastern Jordan is renowned for its UNESCO-listed frescoes, including the earliest known depiction of the zodiac painted on a hemispherical dome?",
+  "answer": "Qasr Amra",
+  "stat_category": "Historical Architecture",
+  "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-18",
-      "question": "Which terraced lake in southwestern Uganda, whose name translates to 'place of little birds', is known for containing 29 islands, including the tiny Akampene or 'Punishment Island'?",
-      "answer": "Lake Bunyonyi",
-      "stat_category": "Lakes",
-      "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in."
-    },
     {
       "date": "2026-12-19",
       "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
@@ -26,6 +19,13 @@
       "answer": "Qasr Amra",
       "stat_category": "Historical Architecture",
       "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes."
+    },
+    {
+      "date": "2026-12-21",
+      "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
+      "answer": "Dongsha Atoll",
+      "stat_category": "Reefs and marine life",
+      "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles."
     }
   ]
 }
