@@ -4,7 +4,7 @@
   "answer": "Bossons Glacier",
   "stat_category": "Glaciology",
   "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-18",
