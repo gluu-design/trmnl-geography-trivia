@@ -76,7 +76,8 @@
     "Uganda",
     "France",
     "Taiwan",
-    "Saint Vincent and the Grenadines"
+    "Saint Vincent and the Grenadines",
+    "Italy"
   ],
   "past_trivia": [
     {
@@ -1007,26 +1008,26 @@
       "fun_fact": "A descendant of an original breadfruit tree planted by Captain William Bligh in 1793 still thrives and produces fruit in the gardens today.",
       "country": "Saint Vincent and the Grenadines",
       "date": "December 22, 2026"
+    },
+    {
+      "question": "Which Italian national park, spanning Basilicata and Calabria, is home to 'Italus', an ancient Heldreich's pine scientifically dated to over 1,230 years old?",
+      "answer": "Pollino National Park",
+      "stat_category": "National Parks",
+      "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades.",
+      "country": "Italy",
+      "date": "December 23, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
-    "answer": "Dongsha Atoll",
-    "stat_category": "Reefs and marine life",
-    "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles.",
-    "country": "Taiwan",
-    "date": "December 21, 2026"
+    "question": "Established in 1765 and famous for receiving breadfruit saplings brought by Captain William Bligh, the oldest continuously operating botanical garden in the Western Hemisphere is located in which Caribbean capital?",
+    "answer": "Kingstown",
+    "stat_category": "capital cities",
+    "fun_fact": "A descendant of an original breadfruit tree planted by Captain William Bligh in 1793 still thrives and produces fruit in the gardens today.",
+    "country": "Saint Vincent and the Grenadines",
+    "date": "December 22, 2026"
   },
-  "last_run_date": "December 21, 2026",
+  "last_run_date": "December 22, 2026",
   "schedule": {
-    "2026-12-14": {
-      "question": "Which archaeological and geological site near Barkly West in South Africa features well-preserved 300-million-year-old striated bedrock polished by ancient glaciers, later used by indigenous artists to carve petroglyphs?",
-      "answer": "Nooitgedacht Glacial Pavements",
-      "stat_category": "glaciology",
-      "fun_fact": "Created during the Carboniferous Dwyka glaciation, the smooth, grooved rock surfaces provided a naturally flattened canvas for Later Stone Age San rock engravings.",
-      "country": "South Africa",
-      "date": "December 14, 2026"
-    },
     "2026-12-15": {
       "question": "Which archipelago of nine uninhabited limestone islets off the coast of Barka is protected as an Omani nature reserve renowned for pristine coral reefs and dense nesting sites of hawksbill turtles?",
       "answer": "Daymaniyat Islands",
@@ -1090,6 +1091,14 @@
       "fun_fact": "A descendant of an original breadfruit tree planted by Captain William Bligh in 1793 still thrives and produces fruit in the gardens today.",
       "country": "Saint Vincent and the Grenadines",
       "date": "December 22, 2026"
+    },
+    "2026-12-23": {
+      "question": "Which Italian national park, spanning Basilicata and Calabria, is home to 'Italus', an ancient Heldreich's pine scientifically dated to over 1,230 years old?",
+      "answer": "Pollino National Park",
+      "stat_category": "National Parks",
+      "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades.",
+      "country": "Italy",
+      "date": "December 23, 2026"
     }
   }
 }
