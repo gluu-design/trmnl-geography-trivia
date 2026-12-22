@@ -4,7 +4,7 @@
   "answer": "Dongsha Atoll",
   "stat_category": "Reefs and marine life",
   "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-20",
