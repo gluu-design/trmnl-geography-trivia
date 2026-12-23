@@ -1,18 +1,11 @@
 {
-  "date": "December 22, 2026",
-  "question": "Established in 1765 and famous for receiving breadfruit saplings brought by Captain William Bligh, the oldest continuously operating botanical garden in the Western Hemisphere is located in which Caribbean capital?",
-  "answer": "Kingstown",
-  "stat_category": "capital cities",
-  "fun_fact": "A descendant of an original breadfruit tree planted by Captain William Bligh in 1793 still thrives and produces fruit in the gardens today.",
-  "show_answer": true,
+  "date": "December 23, 2026",
+  "question": "Which Italian national park, spanning Basilicata and Calabria, is home to 'Italus', an ancient Heldreich's pine scientifically dated to over 1,230 years old?",
+  "answer": "Pollino National Park",
+  "stat_category": "National Parks",
+  "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-21",
-      "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
-      "answer": "Dongsha Atoll",
-      "stat_category": "Reefs and marine life",
-      "fun_fact": "Dongsha Atoll took an estimated 30 million years to form and contains vast underwater seagrass meadows that support foraging green sea turtles."
-    },
     {
       "date": "2026-12-22",
       "question": "Established in 1765 and famous for receiving breadfruit saplings brought by Captain William Bligh, the oldest continuously operating botanical garden in the Western Hemisphere is located in which Caribbean capital?",
@@ -26,6 +19,13 @@
       "answer": "Pollino National Park",
       "stat_category": "National Parks",
       "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades."
+    },
+    {
+      "date": "2026-12-24",
+      "question": "Which treacherous, 13-kilometer artificial valley carved through the continental divide was the most arduous excavation project of the Panama Canal, infamous for relentless landslides?",
+      "answer": "Culebra Cut",
+      "stat_category": "Canals",
+      "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure."
     }
   ]
 }
