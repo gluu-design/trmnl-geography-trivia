@@ -4,7 +4,7 @@
   "answer": "Kingstown",
   "stat_category": "capital cities",
   "fun_fact": "A descendant of an original breadfruit tree planted by Captain William Bligh in 1793 still thrives and produces fruit in the gardens today.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-21",
