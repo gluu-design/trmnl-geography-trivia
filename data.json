@@ -4,7 +4,7 @@
   "answer": "Culebra Cut",
   "stat_category": "Canals",
   "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-23",
