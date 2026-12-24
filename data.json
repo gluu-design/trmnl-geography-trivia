@@ -4,7 +4,7 @@
   "answer": "Pollino National Park",
   "stat_category": "National Parks",
   "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-22",
