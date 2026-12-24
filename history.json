@@ -1025,26 +1025,26 @@
       "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
       "country": "Panama",
       "date": "December 24, 2026"
+    },
+    {
+      "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
+      "answer": "Ayding Lake",
+      "stat_category": "Lowest Elevation",
+      "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight.",
+      "country": "China",
+      "date": "December 25, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which Italian national park, spanning Basilicata and Calabria, is home to 'Italus', an ancient Heldreich's pine scientifically dated to over 1,230 years old?",
-    "answer": "Pollino National Park",
-    "stat_category": "National Parks",
-    "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades.",
-    "country": "Italy",
-    "date": "December 23, 2026"
+    "question": "Which treacherous, 13-kilometer artificial valley carved through the continental divide was the most arduous excavation project of the Panama Canal, infamous for relentless landslides?",
+    "answer": "Culebra Cut",
+    "stat_category": "Canals",
+    "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
+    "country": "Panama",
+    "date": "December 24, 2026"
   },
-  "last_run_date": "December 23, 2026",
+  "last_run_date": "December 24, 2026",
   "schedule": {
-    "2026-12-16": {
-      "question": "Which planned Central American capital city was founded in 1970 to replace a hurricane-ravaged coastal city, making it one of the newest and smallest national capitals in the world?",
-      "answer": "Belmopan",
-      "stat_category": "Capital Cities",
-      "fun_fact": "The name Belmopan is a portmanteau blending 'Belize' and the Mopan River, a prominent tributary flowing through the region.",
-      "country": "Belize",
-      "date": "December 16, 2026"
-    },
     "2026-12-17": {
       "question": "Rising above Lake Thun in the Bernese Alps, which pyramid-shaped Swiss mountain is flanked by the world's longest staircase, comprising 11,674 steps along its funicular railway?",
       "answer": "Mount Niesen",
@@ -1108,6 +1108,14 @@
       "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
       "country": "Panama",
       "date": "December 24, 2026"
+    },
+    "2026-12-25": {
+      "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
+      "answer": "Ayding Lake",
+      "stat_category": "Lowest Elevation",
+      "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight.",
+      "country": "China",
+      "date": "December 25, 2026"
     }
   }
 }
