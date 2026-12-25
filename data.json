@@ -1,18 +1,11 @@
 {
-  "date": "December 24, 2026",
-  "question": "Which treacherous, 13-kilometer artificial valley carved through the continental divide was the most arduous excavation project of the Panama Canal, infamous for relentless landslides?",
-  "answer": "Culebra Cut",
-  "stat_category": "Canals",
-  "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
-  "show_answer": true,
+  "date": "December 25, 2026",
+  "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
+  "answer": "Ayding Lake",
+  "stat_category": "Lowest Elevation",
+  "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-23",
-      "question": "Which Italian national park, spanning Basilicata and Calabria, is home to 'Italus', an ancient Heldreich's pine scientifically dated to over 1,230 years old?",
-      "answer": "Pollino National Park",
-      "stat_category": "National Parks",
-      "fun_fact": "Despite centuries of harsh mountain conditions, Italus is still actively growing, adding fresh tree rings in recent decades."
-    },
     {
       "date": "2026-12-24",
       "question": "Which treacherous, 13-kilometer artificial valley carved through the continental divide was the most arduous excavation project of the Panama Canal, infamous for relentless landslides?",
@@ -26,6 +19,13 @@
       "answer": "Ayding Lake",
       "stat_category": "Lowest Elevation",
       "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight."
+    },
+    {
+      "date": "2026-12-26",
+      "question": "Located on the island of Babeldaob, what purpose-built settlement replaced Koror in 2006 to become the official national capital of Palau?",
+      "answer": "Ngerulmud",
+      "stat_category": "Capital Cities",
+      "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents."
     }
   ]
 }
