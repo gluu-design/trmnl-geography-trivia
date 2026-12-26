@@ -79,7 +79,8 @@
     "Saint Vincent and the Grenadines",
     "Italy",
     "Panama",
-    "Palau"
+    "Palau",
+    "Guatemala"
   ],
   "past_trivia": [
     {
@@ -1042,26 +1043,26 @@
       "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
       "country": "Palau",
       "date": "December 26, 2026"
+    },
+    {
+      "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
+      "answer": "Lake Chicabal",
+      "stat_category": "Lakes",
+      "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
+      "country": "Guatemala",
+      "date": "December 27, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
-    "answer": "Ayding Lake",
-    "stat_category": "Lowest Elevation",
-    "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight.",
-    "country": "China",
-    "date": "December 25, 2026"
+    "question": "Located on the island of Babeldaob, what purpose-built settlement replaced Koror in 2006 to become the official national capital of Palau?",
+    "answer": "Ngerulmud",
+    "stat_category": "Capital Cities",
+    "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
+    "country": "Palau",
+    "date": "December 26, 2026"
   },
-  "last_run_date": "December 25, 2026",
+  "last_run_date": "December 26, 2026",
   "schedule": {
-    "2026-12-18": {
-      "question": "Which terraced lake in southwestern Uganda, whose name translates to 'place of little birds', is known for containing 29 islands, including the tiny Akampene or 'Punishment Island'?",
-      "answer": "Lake Bunyonyi",
-      "stat_category": "Lakes",
-      "fun_fact": "Lacking both snails and crocodiles, Lake Bunyonyi is one of the very few freshwater lakes in East Africa completely free of bilharzia and safe to swim in.",
-      "country": "Uganda",
-      "date": "December 18, 2026"
-    },
     "2026-12-19": {
       "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
       "answer": "Bossons Glacier",
@@ -1125,6 +1126,14 @@
       "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
       "country": "Palau",
       "date": "December 26, 2026"
+    },
+    "2026-12-27": {
+      "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
+      "answer": "Lake Chicabal",
+      "stat_category": "Lakes",
+      "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
+      "country": "Guatemala",
+      "date": "December 27, 2026"
     }
   }
 }
