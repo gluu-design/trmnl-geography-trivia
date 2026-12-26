@@ -4,7 +4,7 @@
   "answer": "Ayding Lake",
   "stat_category": "Lowest Elevation",
   "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-24",
