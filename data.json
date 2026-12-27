@@ -4,7 +4,7 @@
   "answer": "Ngerulmud",
   "stat_category": "Capital Cities",
   "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-25",
