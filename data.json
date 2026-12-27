@@ -1,18 +1,11 @@
 {
-  "date": "December 26, 2026",
-  "question": "Located on the island of Babeldaob, what purpose-built settlement replaced Koror in 2006 to become the official national capital of Palau?",
-  "answer": "Ngerulmud",
-  "stat_category": "Capital Cities",
-  "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
-  "show_answer": true,
+  "date": "December 27, 2026",
+  "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
+  "answer": "Lake Chicabal",
+  "stat_category": "Lakes",
+  "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-25",
-      "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
-      "answer": "Ayding Lake",
-      "stat_category": "Lowest Elevation",
-      "fun_fact": "Its Uyghur name translates to 'Moon Lake' due to the luminous white salt crystals across the dry basin resembling moonlight."
-    },
     {
       "date": "2026-12-26",
       "question": "Located on the island of Babeldaob, what purpose-built settlement replaced Koror in 2006 to become the official national capital of Palau?",
@@ -26,6 +19,13 @@
       "answer": "Lake Chicabal",
       "stat_category": "Lakes",
       "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops."
+    },
+    {
+      "date": "2026-12-28",
+      "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
+      "answer": "Kediet ej Jill",
+      "stat_category": "Extreme Points",
+      "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically."
     }
   ]
 }

@@ -1051,26 +1051,26 @@
       "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
       "country": "Guatemala",
       "date": "December 27, 2026"
+    },
+    {
+      "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
+      "answer": "Kediet ej Jill",
+      "stat_category": "Extreme Points",
+      "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
+      "country": "Mauritania",
+      "date": "December 28, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Located on the island of Babeldaob, what purpose-built settlement replaced Koror in 2006 to become the official national capital of Palau?",
-    "answer": "Ngerulmud",
-    "stat_category": "Capital Cities",
-    "fun_fact": "Ngerulmud features an ornate capitol complex modeled after the US Capitol, yet stands in the jungle with fewer than 300 permanent residents.",
-    "country": "Palau",
-    "date": "December 26, 2026"
+    "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
+    "answer": "Lake Chicabal",
+    "stat_category": "Lakes",
+    "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
+    "country": "Guatemala",
+    "date": "December 27, 2026"
   },
-  "last_run_date": "December 26, 2026",
+  "last_run_date": "December 27, 2026",
   "schedule": {
-    "2026-12-19": {
-      "question": "Which Mont Blanc glacier is renowned for periodically disgorging wreckage, diplomatic mail, and gemstones from two separate commercial Air India plane crashes from the mid-20th century?",
-      "answer": "Bossons Glacier",
-      "stat_category": "Glaciology",
-      "fun_fact": "In 2013, a mountaineer found a metal box of emeralds and sapphires on the glacier, which French authorities eventually split with him.",
-      "country": "France",
-      "date": "December 19, 2026"
-    },
     "2026-12-20": {
       "question": "Which 8th-century desert castle in eastern Jordan is renowned for its UNESCO-listed frescoes, including the earliest known depiction of the zodiac painted on a hemispherical dome?",
       "answer": "Qasr Amra",
@@ -1134,6 +1134,14 @@
       "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
       "country": "Guatemala",
       "date": "December 27, 2026"
+    },
+    "2026-12-28": {
+      "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
+      "answer": "Kediet ej Jill",
+      "stat_category": "Extreme Points",
+      "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
+      "country": "Mauritania",
+      "date": "December 28, 2026"
     }
   }
 }
