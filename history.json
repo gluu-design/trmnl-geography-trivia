@@ -1059,26 +1059,26 @@
       "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
       "country": "Mauritania",
       "date": "December 28, 2026"
+    },
+    {
+      "question": "Following the flooding caused by the Aswan dams, the ancient Philae temple complex was dismantled stone by stone and reconstructed on which higher-elevation Nile island in Egypt?",
+      "answer": "Agilkia Island",
+      "stat_category": "Islands",
+      "fun_fact": "Engineers landscaped Agilkia Island with explosives to closely match the original shape of sunken Philae Island before rebuilding the temples from roughly 40,000 blocks.",
+      "country": "Egypt",
+      "date": "December 29, 2026"
     }
   ],
   "todays_trivia": {
-    "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
-    "answer": "Lake Chicabal",
-    "stat_category": "Lakes",
-    "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops.",
-    "country": "Guatemala",
-    "date": "December 27, 2026"
+    "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
+    "answer": "Kediet ej Jill",
+    "stat_category": "Extreme Points",
+    "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
+    "country": "Mauritania",
+    "date": "December 28, 2026"
   },
-  "last_run_date": "December 27, 2026",
+  "last_run_date": "December 28, 2026",
   "schedule": {
-    "2026-12-20": {
-      "question": "Which 8th-century desert castle in eastern Jordan is renowned for its UNESCO-listed frescoes, including the earliest known depiction of the zodiac painted on a hemispherical dome?",
-      "answer": "Qasr Amra",
-      "stat_category": "Historical Architecture",
-      "fun_fact": "Inside its bathhouse caldarium, the fresco accurately details 36 constellations alongside rare early Islamic depictions of musicians and hunting scenes.",
-      "country": "Jordan",
-      "date": "December 20, 2026"
-    },
     "2026-12-21": {
       "question": "Encompassing an expansive circular coral reef with an inner lagoon over 16 kilometers wide, which isolated atoll in the northern South China Sea was designated as Taiwan's first marine national park?",
       "answer": "Dongsha Atoll",
@@ -1142,6 +1142,14 @@
       "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
       "country": "Mauritania",
       "date": "December 28, 2026"
+    },
+    "2026-12-29": {
+      "question": "Following the flooding caused by the Aswan dams, the ancient Philae temple complex was dismantled stone by stone and reconstructed on which higher-elevation Nile island in Egypt?",
+      "answer": "Agilkia Island",
+      "stat_category": "Islands",
+      "fun_fact": "Engineers landscaped Agilkia Island with explosives to closely match the original shape of sunken Philae Island before rebuilding the temples from roughly 40,000 blocks.",
+      "country": "Egypt",
+      "date": "December 29, 2026"
     }
   }
 }
