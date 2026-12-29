@@ -4,7 +4,7 @@
   "answer": "Kediet ej Jill",
   "stat_category": "Extreme Points",
   "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-27",
