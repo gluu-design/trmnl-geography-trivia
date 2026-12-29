@@ -1,18 +1,11 @@
 {
-  "date": "December 28, 2026",
-  "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
-  "answer": "Kediet ej Jill",
-  "stat_category": "Extreme Points",
-  "fun_fact": "Due to its enormous concentration of magnetite, Kediet ej Jill generates a localized magnetic anomaly that causes compass needles to spin erratically.",
-  "show_answer": true,
+  "date": "December 29, 2026",
+  "question": "Following the flooding caused by the Aswan dams, the ancient Philae temple complex was dismantled stone by stone and reconstructed on which higher-elevation Nile island in Egypt?",
+  "answer": "Agilkia Island",
+  "stat_category": "Islands",
+  "fun_fact": "Engineers landscaped Agilkia Island with explosives to closely match the original shape of sunken Philae Island before rebuilding the temples from roughly 40,000 blocks.",
+  "show_answer": false,
   "geo_days": [
-    {
-      "date": "2026-12-27",
-      "question": "Which volcanic crater lake in the southwestern highlands of Guatemala is sacred to the Mam Maya, who forbid visitors from swimming or throwing stones to protect traditional rituals?",
-      "answer": "Lake Chicabal",
-      "stat_category": "Lakes",
-      "fun_fact": "During the Mam Maya festival of Rogativa por la Lluvia, spiritual leaders pray along Lake Chicabal's foggy shores for abundant rains and crops."
-    },
     {
       "date": "2026-12-28",
       "question": "Rising 915 meters above the surrounding desert in the Tiris Zemmour region, what iron-rich mountain is the highest natural point in Mauritania?",
@@ -26,6 +19,13 @@
       "answer": "Agilkia Island",
       "stat_category": "Islands",
       "fun_fact": "Engineers landscaped Agilkia Island with explosives to closely match the original shape of sunken Philae Island before rebuilding the temples from roughly 40,000 blocks."
+    },
+    {
+      "date": "2026-12-30",
+      "question": "Rising 350 meters above the surrounding valley near Mbabane, Eswatini, what massive three-billion-year-old granite inselberg is celebrated as one of the largest exposed rock domes on Earth?",
+      "answer": "Sibebe Rock",
+      "stat_category": "Landforms",
+      "fun_fact": "Unlike Australia's Uluru, Sibebe is open to hikers, though scaling its bare granite face is often likened to walking up a giant bar of wet soap."
     }
   ]
 }
