@@ -4,7 +4,7 @@
   "answer": "Agilkia Island",
   "stat_category": "Islands",
   "fun_fact": "Engineers landscaped Agilkia Island with explosives to closely match the original shape of sunken Philae Island before rebuilding the temples from roughly 40,000 blocks.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-28",
