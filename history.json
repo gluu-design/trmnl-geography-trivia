@@ -1093,26 +1093,26 @@
       "fun_fact": "Builders moved an estimated 750,000 metric tons of basalt columns to construct Nan Madol, all without wheels, metal tools, or draft animals.",
       "country": "Federated States of Micronesia",
       "date": "January 01, 2027"
+    },
+    {
+      "question": "Located in the Cordillera Central of the Ecuadorian Andes, which stratovolcano features the only point on Earth's equator covered in permanent snow?",
+      "answer": "Cayambe",
+      "stat_category": "Volcanology",
+      "fun_fact": "At 4,690 meters on Cayambe's southern slope, the equator reaches its highest elevation on Earth and its only location with perpetual snow.",
+      "country": "Ecuador",
+      "date": "January 02, 2027"
     }
   ],
   "todays_trivia": {
-    "question": "Which Chilean national park preserves an isolated relic of Valdivian temperate rainforest that miraculously survives surrounded by semi-arid desert, nourished entirely by thick coastal fog known as camanchaca?",
-    "answer": "Bosque de Fray Jorge National Park",
-    "stat_category": "Biomes & Ecosystems",
-    "fun_fact": "By trapping coastal fog in their leaves and branches, the forest's trees condense up to ten times more water than the scant 11 centimeters of annual rainfall.",
-    "country": "Chile",
-    "date": "December 31, 2026"
+    "question": "Constructed atop a coral reef off the eastern coast of Pohnpei, which ancient ruined megalithic city consists of nearly 100 artificial islets interconnected by canals?",
+    "answer": "Nan Madol",
+    "stat_category": "Archaeological Sites",
+    "fun_fact": "Builders moved an estimated 750,000 metric tons of basalt columns to construct Nan Madol, all without wheels, metal tools, or draft animals.",
+    "country": "Federated States of Micronesia",
+    "date": "January 01, 2027"
   },
-  "last_run_date": "December 31, 2026",
+  "last_run_date": "January 01, 2027",
   "schedule": {
-    "2026-12-24": {
-      "question": "Which treacherous, 13-kilometer artificial valley carved through the continental divide was the most arduous excavation project of the Panama Canal, infamous for relentless landslides?",
-      "answer": "Culebra Cut",
-      "stat_category": "Canals",
-      "fun_fact": "During excavation of the Culebra Cut, unpredictable landslides repeatedly filled the channel overnight, sometimes raising the cut's floor by dozens of feet from pressure.",
-      "country": "Panama",
-      "date": "December 24, 2026"
-    },
     "2026-12-25": {
       "question": "Lying approximately 154 meters below sea level in the Turpan Depression, what salt lake bed forms the lowest natural land point in China?",
       "answer": "Ayding Lake",
@@ -1176,6 +1176,14 @@
       "fun_fact": "Builders moved an estimated 750,000 metric tons of basalt columns to construct Nan Madol, all without wheels, metal tools, or draft animals.",
       "country": "Federated States of Micronesia",
       "date": "January 01, 2027"
+    },
+    "2027-01-02": {
+      "question": "Located in the Cordillera Central of the Ecuadorian Andes, which stratovolcano features the only point on Earth's equator covered in permanent snow?",
+      "answer": "Cayambe",
+      "stat_category": "Volcanology",
+      "fun_fact": "At 4,690 meters on Cayambe's southern slope, the equator reaches its highest elevation on Earth and its only location with perpetual snow.",
+      "country": "Ecuador",
+      "date": "January 02, 2027"
     }
   }
 }
