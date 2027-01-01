@@ -4,7 +4,7 @@
   "answer": "Nan Madol",
   "stat_category": "Archaeological Sites",
   "fun_fact": "Builders moved an estimated 750,000 metric tons of basalt columns to construct Nan Madol, all without wheels, metal tools, or draft animals.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-31",
