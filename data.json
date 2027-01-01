@@ -4,7 +4,7 @@
   "answer": "Bosque de Fray Jorge National Park",
   "stat_category": "Biomes & Ecosystems",
   "fun_fact": "By trapping coastal fog in their leaves and branches, the forest's trees condense up to ten times more water than the scant 11 centimeters of annual rainfall.",
-  "show_answer": false,
+  "show_answer": true,
   "geo_days": [
     {
       "date": "2026-12-30",
